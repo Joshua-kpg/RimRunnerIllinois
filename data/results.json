@@ -39977,6 +39977,21 @@
    "verified": true,
    "winner": "away"
   },
+  "d5dcf73f-a43c-45b7-80da-f4a1c79e76bb": {
+   "awayMp": "189516ff-107b-4881-9637-37edf32b0cbf",
+   "awayScore": 25,
+   "date": "2026-12-23",
+   "forfeit": false,
+   "gameId": "il26-x744",
+   "gameType": "non-conference",
+   "homeMp": "2286cead-ad0a-44c8-b83f-a6824ad7f823",
+   "homeScore": 64,
+   "neutral": true,
+   "source": "scores-page",
+   "state": "applied",
+   "verified": true,
+   "winner": "home"
+  },
   "d5e4177e-8e73-4a5a-9185-34a4e395111c": {
    "awayMp": "9bbf23b0-de8b-4de0-a492-73abd4a26c12",
    "awayScore": 60,
